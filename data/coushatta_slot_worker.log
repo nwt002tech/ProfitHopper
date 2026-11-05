@@ -1,20 +1,20 @@
 {
   "search_url": "https://www.coushattacasinoresort.com/gaming/slot-search/",
   "wildcard": "%%%",
-  "active_sid_count": 2973,
+  "active_sid_count": 2971,
   "captured_response_count": 1,
   "page_title": "Slot Search - Coushatta Casino Resort",
   "strategy": "live_playwright_wildcard_search",
-  "started_at": "2026-10-29T16:56:45.181133+00:00",
-  "finished_at": "2026-10-29T17:01:23.350671+00:00",
-  "parsed_record_count": 2973,
+  "started_at": "2026-11-05T18:02:24.399530+00:00",
+  "finished_at": "2026-11-05T18:08:15.048296+00:00",
+  "parsed_record_count": 2971,
   "parse_ratio": 1.0,
-  "unique_games": 1308,
+  "unique_games": 1306,
   "manufacturers": 13,
   "denominations": 15,
-  "volatility_known": 2973,
-  "map_url_known": 2973,
+  "volatility_known": 2971,
+  "map_url_known": 2971,
   "source_of_truth": "Coushatta live wildcard search results only",
   "numeric_sid_scan_used": false
 }
-Validated 2973 active Coushatta records / 1308 unique titles with map links
+Validated 2971 active Coushatta records / 1306 unique titles with map links
