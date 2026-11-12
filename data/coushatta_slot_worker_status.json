@@ -1,13 +1,15 @@
 {
-  "status": "running",
+  "status": "succeeded",
   "started_at": "2026-11-12T18:18:52.983470+00:00",
-  "finished_at": null,
+  "finished_at": "2026-11-12T18:23:59.334851+00:00",
   "workflow_run_id": "43278504616",
   "workflow_run_number": "19",
   "workflow_sha": "fad6314f0f49b7a6d7404284c26e00a278eccf14",
-  "scrape_exit_code": null,
-  "validation_exit_code": null,
-  "record_count": null,
-  "unique_titles": null,
+  "setup_python_outcome": "success",
+  "install_dependencies_outcome": "success",
+  "scrape_outcome": "success",
+  "validation_outcome": "success",
+  "record_count": 2971,
+  "unique_titles": 1306,
   "error_excerpt": null
 }
